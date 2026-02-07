@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>wzj-xuancx.github.io</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0f14;
+      color: #e8eef6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      width: 100%;
+      max-width: 920px;
+      padding: 48px 20px 18px;
+      box-sizing: border-box;
+    }
+    h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 0.5px;
+    }
+    p {
+      margin: 10px 0 0;
+      opacity: 0.85;
+    }
+    main {
+      width: 100%;
+      max-width: 920px;
+      padding: 0 20px 60px;
+      box-sizing: border-box;
+    }
+    .grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 18px;
+    }
+    a.card {
+      display: block;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 16px;
+      text-decoration: none;
+      color: inherit;
+      background: rgba(255, 255, 255, 0.04);
+      transition: transform 140ms ease, background 140ms ease, border-color 140ms ease;
+    }
+    a.card:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+    .cardTitle {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .icon {
+      width: 18px;
+      height: 18px;
+      display: inline-block;
+      border-radius: 4px;
+      background: linear-gradient(135deg, #4b9cff, #7c5cff);
+    }
+    .cardDesc {
+      margin: 10px 0 0;
+      opacity: 0.85;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+    footer {
+      width: 100%;
+      max-width: 920px;
+      padding: 0 20px 24px;
+      box-sizing: border-box;
+      opacity: 0.7;
+      font-size: 13px;
+    }
+    @media (prefers-color-scheme: light) {
+      body {
+        background: #f6f8fb;
+        color: #0b0f14;
+      }
+      a.card {
+        border-color: rgba(0, 0, 0, 0.12);
+        background: rgba(0, 0, 0, 0.03);
+      }
+      a.card:hover {
+        background: rgba(0, 0, 0, 0.04);
+        border-color: rgba(0, 0, 0, 0.18);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Wang Zijun</h1>
+    <p>wzj-xuancx.github.io</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <a class="card" href="./games/">
+        <div class="cardTitle"><span class="icon" aria-hidden="true"></span><span>games/</span></div>
+        <div class="cardDesc">进入我的小游戏列表</div>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div>提示：如果你新增了更多游戏文件，记得在 games/index.html 里加上链接。</div>
+  </footer>
+</body>
+</html>

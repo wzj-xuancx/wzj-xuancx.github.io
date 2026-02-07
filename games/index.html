@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>games</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 28px 18px 48px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0f14;
+      color: #e8eef6;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 0.2px;
+    }
+    .back {
+      opacity: 0.85;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .item {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      transition: transform 140ms ease, border-color 140ms ease, background 140ms ease;
+    }
+    .item:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .name {
+      margin: 0;
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .desc {
+      margin: 8px 0 0;
+      opacity: 0.85;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    @media (prefers-color-scheme: light) {
+      body {
+        background: #f6f8fb;
+        color: #0b0f14;
+      }
+      .back,
+      .item {
+        border-color: rgba(0, 0, 0, 0.12);
+        background: rgba(0, 0, 0, 0.03);
+      }
+      .item:hover {
+        border-color: rgba(0, 0, 0, 0.18);
+        background: rgba(0, 0, 0, 0.04);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <h1>games/</h1>
+      <a class="back" href="../">返回首页</a>
+    </div>
+
+    <div class="list">
+      <a class="item" href="./小球秩序.html">
+        <p class="name">小球秩序</p>
+        <p class="desc">打开游戏页面</p>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
